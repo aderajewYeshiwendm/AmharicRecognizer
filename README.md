@@ -48,3 +48,16 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+
+// 0: ha(ሀ)
+// 1: la(ለ)
+// 2: hha(ሐ)
+// 3: ma(መ)
+// 4: sa(ሠ)
+// 5: ra(ረ)
+// 6: sa(ሰ)
+// 7: sha(ሸ)
+// 8: qa(ቀ)
+// 9: ba(በ)
